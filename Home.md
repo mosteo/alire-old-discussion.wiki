@@ -1,7 +1,7 @@
 # ALIRE
 ## Design of an Ada language library repository
-### Welcome to the alire wiki!
 
 ### pre-pre-alpha milestones
 * todo
 
+[Client-side tool](https://github.com/mosteo/alire/wiki/Client-side-tool)
