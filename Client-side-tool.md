@@ -1,9 +1,12 @@
 ## Language to be used
 
-### Python:
+### Ada:
 **pros**
+- Need I to write them? :P
 
 **cons**
+- Requires compilation by the user, or
+- Requires generation of static binaries
 
 ### Go:
 
@@ -14,5 +17,10 @@
 - Command-line apps that run most anywhere
 - Talk to external C libraries or make native system calls
 - Clean language and well maintained
+
+**cons**
+
+### Python:
+**pros**
 
 **cons**
