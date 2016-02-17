@@ -14,7 +14,7 @@ D means dub, H means hackage.
  3. Both are available as source, precompiled, and packaged in main distros.
 
 4. Consistency enforcement
- 1. D: http://semver.org versioning is used for tags within the repositories. The package metadata indicates with version ranges are allowed.
+ 1. D: http://semver.org versioning is used for tags within the repositories. The package metadata indicates which version ranges are allowed.
  2. H: A custom versioning system quite similar to semver is used to label tarballs.
 
 5. Updates
