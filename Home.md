@@ -15,6 +15,6 @@
 * dub package publishing: http://code.dlang.org/publish
 * dub metadata specification: http://code.dlang.org/package-format
 * hackage package publishing: https://hackage.haskell.org/upload
-* hackage main index: https://hackage.haskell.org/packages/
+* hackage main index: http://hackage.haskell.org/packages/index.tar.gz
 * semantic versioning: http://semver.org/
 * paper on code consistency: http://users.ece.utexas.edu/~perry/work/papers/icsm87.pdf
