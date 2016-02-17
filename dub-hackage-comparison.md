@@ -19,7 +19,7 @@ D means dub, H means hackage.
 
 5. Updates
  1. D: repositories are fetched twice an hour looking for new version tags, that become available to other libs as dependencies.
- 2: H: new tarballs have to be uploaded, initially as candidates that are later manually promoted.
+ 2. H: new tarballs have to be uploaded, initially as candidates that are later manually promoted.
 
 6. Maintenance
  1. D: The submitter must ensure metadata is proper and things work out (I think), so no further maintenance.
