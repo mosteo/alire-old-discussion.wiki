@@ -27,3 +27,4 @@ D means dub, H means hackage.
 
 7. Extras
  1. The dub tool can be used to generate a project skeleton and change the metadata in preparation for compilation. In general seems more mature (but I could be wrong) and supports several compilers/targets/configurations.
+ 2. dub somehow tackles platform-specific config drawing from the metadata.
