@@ -2,7 +2,8 @@
 ## Design of an Ada language library repository
 
 ### Pre-pre-alpha features/milestones
-* Metadata file spec (borrow from dub/hackage?)
+* Ada-only modules
+* Metadata file spec (borrow from debian/dub/hackage?)
 * Manual consistency verification?
 * ...
 
