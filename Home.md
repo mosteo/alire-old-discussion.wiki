@@ -7,6 +7,16 @@
 * Manual consistency verification?
 * ...
 
+### Metadata
+Mandatory
+* Name: String
+* License: String
+* ...
+
+Optional
+* Description: String
+* ...
+
 ### Other pages on this wiki
 [Client-side tool](https://github.com/mosteo/alire/wiki/Client-side-tool)
 
