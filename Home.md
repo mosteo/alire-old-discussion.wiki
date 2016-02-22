@@ -17,9 +17,6 @@ Optional
 * Description: String
 * ...
 
-### Other pages on this wiki
-[Client-side tool](https://github.com/mosteo/alire/wiki/Client-side-tool)
-
 ### References
 
 * dub package publishing: http://code.dlang.org/publish
@@ -28,3 +25,4 @@ Optional
 * hackage main index: http://hackage.haskell.org/packages/index.tar.gz
 * semantic versioning: http://semver.org/
 * paper on code consistency: http://users.ece.utexas.edu/~perry/work/papers/icsm87.pdf
+* nix project: https://nixos.org/nix/
